@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSIwIDAgNjgwIDY4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0icm91bmRDbGlwNyI+CiAgICAgIDxyZWN0IHg9IjkwIiB5PSI5MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIHJ4PSI4MCIvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+CgogIDxyZWN0IHg9IjkwIiB5PSI5MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIHJ4PSI4MCIgZmlsbD0iIzVCQzhGNSIvPgoKICA8ZyBjbGlwLXBhdGg9InVybCgjcm91bmRDbGlwNykiPgogICAgPHJlY3QgeD0iOTAiIHk9IjkwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE4MCIgZmlsbD0iIzg3Q0VFQiIvPgogICAgPHJlY3QgeD0iOTAiIHk9IjI3MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiM2QkM0RTgiLz4KICAgIDxlbGxpcHNlIGN4PSIxNjAiIGN5PSIxNTUiIHJ4PSIzOCIgcnk9IjIyIiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC45Ii8+CiAgICA8ZWxsaXBzZSBjeD0iMTk1IiBjeT0iMTQ1IiByeD0iMzAiIHJ5PSIyMCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuOSIvPgogICAgPGVsbGlwc2UgY3g9IjEzMCIgY3k9IjE1OCIgcng9IjI1IiByeT0iMTgiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjkiLz4KICAgIDxlbGxpcHNlIGN4PSI0OTAiIGN5PSIxNzAiIHJ4PSI0MiIgcnk9IjI0IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC44NSIvPgogICAgPGVsbGlwc2UgY3g9IjUyOCIgY3k9IjE2MCIgcng9IjI4IiByeT0iMTgiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjg1Ii8+CiAgICA8ZWxsaXBzZSBjeD0iNDYwIiBjeT0iMTczIiByeD0iMjIiIHJ5PSIxNiIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuODUiLz4KICAgIDxlbGxpcHNlIGN4PSIzNDAiIGN5PSIxMzAiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC43Ii8+CiAgICA8ZWxsaXBzZSBjeD0iMzY4IiBjeT0iMTIyIiByeD0iMjIiIHJ5PSIxNCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuNyIvPgogICAgPHJlY3QgeD0iMTE4IiB5PSI5MCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjE1NSIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMTI0IiB5PSI5MCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE1NSIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iMTA4IiB5PSIyNDAiIHdpZHRoPSI4OCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiM0Q0FGNTAiLz4KICAgIDxyZWN0IHg9IjExNCIgeT0iMjQwIiB3aWR0aD0iMjIiIGhlaWdodD0iMzYiIHJ4PSIzIiBmaWxsPSIjN0JENjdCIi8+CiAgICA8cmVjdCB4PSIxMDgiIHk9IjM0MCIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iMTE0IiB5PSIzNDAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM3QkQ2N0IiLz4KICAgIDxyZWN0IHg9IjExOCIgeT0iMzc2IiB3aWR0aD0iNjgiIGhlaWdodD0iMTEwIiBmaWxsPSIjM0Q4QjNEIi8+CiAgICA8cmVjdCB4PSIxMjQiIHk9IjM3NiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjExMCIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iNDk0IiB5PSI5MCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjE4NSIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNTAwIiB5PSI5MCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4NSIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iNDg0IiB5PSIyNzAiIHdpZHRoPSI4OCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiM0Q0FGNTAiLz4KICAgIDxyZWN0IHg9IjQ5MCIgeT0iMjcwIiB3aWR0aD0iMjIiIGhlaWdodD0iMzYiIHJ4PSIzIiBmaWxsPSIjN0JENjdCIi8+CiAgICA8cmVjdCB4PSI0ODQiIHk9IjM2MCIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iNDkwIiB5PSIzNjAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM3QkQ2N0IiLz4KICAgIDxyZWN0IHg9IjQ5NCIgeT0iMzk2IiB3aWR0aD0iNjgiIGhlaWdodD0iOTAiIGZpbGw9IiMzRDhCM0QiLz4KICAgIDxyZWN0IHg9IjUwMCIgeT0iMzk2IiB3aWR0aD0iMTgiIGhlaWdodD0iOTAiIGZpbGw9IiM1REI4NUQiLz4KICAgIDxyZWN0IHg9IjkwIiB5PSI0NjIiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTI4IiBmaWxsPSIjNENBRjUwIi8+CiAgICA8cmVjdCB4PSI5MCIgeT0iNDYyIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjNURCODVEIi8+CiAgICA8cmVjdCB4PSI5MCIgeT0iNDg2IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjEwNCIgZmlsbD0iI0M4QTA1QSIvPgogICAgPHJlY3QgeD0iOTAiIHk9IjQ4NiIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOCIgZmlsbD0iI2EwNzg0MCIvPgogICAgPHJlY3QgeD0iMTEwIiB5PSI0NTUiIHdpZHRoPSI4IiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMTQwIiB5PSI0NTgiIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iMTcwIiB5PSI0NTMiIHdpZHRoPSI4IiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMjEwIiB5PSI0NTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjE4IiByeD0iMyIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iMjUwIiB5PSI0NTQiIHdpZHRoPSI4IiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMzAwIiB5PSI0NTciIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iMzcwIiB5PSI0NTMiIHdpZHRoPSI4IiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNDEwIiB5PSI0NTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjE4IiByeD0iMyIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iNDUwIiB5PSI0NTQiIHdpZHRoPSI4IiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNDkwIiB5PSI0NTciIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iNTMwIiB5PSI0NTMiIHdpZHRoPSI4IiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNTYwIiB5PSI0NTUiIHdpZHRoPSI2IiBoZWlnaHQ9IjE4IiByeD0iMyIgZmlsbD0iIzVEQjg1RCIvPgogICAgPGVsbGlwc2UgY3g9IjMzMCIgY3k9IjMyNSIgcng9Ijg4IiByeT0iNzUiIGZpbGw9IiNGNUE2MjMiLz4KICAgIDxlbGxpcHNlIGN4PSIzNDUiIGN5PSIzMzUiIHJ4PSI1NSIgcnk9IjQ4IiBmaWxsPSIjRjhDNTZEIi8+CiAgICA8ZWxsaXBzZSBjeD0iMjk1IiBjeT0iMzMwIiByeD0iNTgiIHJ5PSIzNCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDI5NSAzMzApIiBmaWxsPSIjRTg4NjBBIi8+CiAgICA8cGF0aCBkPSJNMjQ4IDMxMCBMMjA1IDI3MCBMMjE4IDMwNSBMMjAwIDMyNSBMMjI1IDMyMCBMMjEwIDM0NSBMMjQyIDMzMyIgZmlsbD0iI0Q0NzMwQSIvPgogICAgPGVsbGlwc2UgY3g9IjM2MiIgY3k9IjI2NyIgcng9IjMwIiByeT0iMzgiIGZpbGw9IiNGNUE2MjMiLz4KICAgIDxlbGxpcHNlIGN4PSIzNzUiIGN5PSIyMjgiIHJ4PSI0MiIgcnk9IjM4IiBmaWxsPSIjRjVBNjIzIi8+CiAgICA8ZWxsaXBzZSBjeD0iMzgyIiBjeT0iMjI1IiByeD0iMjgiIHJ5PSIyNCIgZmlsbD0iI0Y4QzU2RCIgb3BhY2l0eT0iMC41Ii8+CiAgICA8cGF0aCBkPSJNMzY1IDE5OCBDMzY5IDE3MiAzODMgMTY1IDM4NyAxODIgQzM5NSAxNjAgNDA3IDE2NSA0MDMgMTgyIEM0MTMgMTY1IDQyMSAxNzIgNDE1IDE4OCBDNDExIDE4MCAzOTcgMTg4IDM5MiAxOTUgTDM3NyAyMDAgWiIgZmlsbD0iI0U1MzkzNSIvPgogICAgPGVsbGlwc2UgY3g9IjM5NSIgY3k9IjI1MiIgcng9IjE0IiByeT0iMTgiIGZpbGw9IiNFNTM5MzUiLz4KICAgIDxwYXRoIGQ9Ik00MTEgMjIwIEw0NTAgMjI4IEw0MTEgMjM4IFoiIGZpbGw9IiNGRkMxMDciLz4KICAgIDxsaW5lIHgxPSI0MTEiIHkxPSIyMjkiIHgyPSI0NDYiIHkyPSIyMjkiIHN0cm9rZT0iI2U2YTgwMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDxjaXJjbGUgY3g9IjM5NyIgY3k9IjIxNSIgcj0iMTUiIGZpbGw9IndoaXRlIi8+CiAgICA8Y2lyY2xlIGN4PSI0MDAiIGN5PSIyMTUiIHI9IjEwIiBmaWxsPSIjMWExYTJlIi8+CiAgICA8Y2lyY2xlIGN4PSI0MDQiIGN5PSIyMTAiIHI9IjQiIGZpbGw9IndoaXRlIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTciIGN5PSIyMTUiIHI9IjE1IiBmaWxsPSJub25lIiBzdHJva2U9IiNjODg2MGEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cGF0aCBkPSJNMzg2IDIwMCBRMzk3IDE5NSA0MDggMjAwIiBzdHJva2U9IiNjODg2MGEiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8cmVjdCB4PSIzMTAiIHk9IjM5MyIgd2lkdGg9IjEyIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0ZGQzEwNyIvPgogICAgPHJlY3QgeD0iMzM4IiB5PSIzOTMiIHdpZHRoPSIxMiIgaGVpZ2h0PSI0MCIgcng9IjQiIGZpbGw9IiNGRkMxMDciLz4KICAgIDxwYXRoIGQ9Ik0zMTAgNDMzIEwyOTAgNDQ1IE0zMTAgNDMzIEwzMDUgNDUwIE0zMTAgNDMzIEwzMjIgNDQ3IiBzdHJva2U9IiNGRkMxMDciIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNMzUwIDQzMyBMMzMwIDQ0NSBNMzUwIDQzMyBMMzQ1IDQ1MCBNMzUwIDQzMyBMMzYyIDQ0NyIgc3Ryb2tlPSIjRkZDMTA3IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHJlY3QgeD0iNDI0IiB5PSIxMzMiIHdpZHRoPSIxNTgiIGhlaWdodD0iNzIiIHJ4PSIxOCIgZmlsbD0icmdiYSgwLDAsMCwwLjE1KSIvPgogICAgPHBhdGggZD0iTTQzOCAxMjggUTQyMCAxMjggNDIwIDE0NiBMNDIwIDE4MiBRNDIwIDIwMCA0MzggMjAwIEw0NTIgMjAwIEw0NDAgMjE4IEw0NjggMjAwIEw1NjAgMjAwIFE1NzggMjAwIDU3OCAxODIgTDU3OCAxNDYgUTU3OCAxMjggNTYwIDEyOCBaIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjMWEwYTJlIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDx0ZXh0IHg9IjQ5OSIgeT0iMTU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ0FyaWFsIEJsYWNrJywgSW1wYWN0LCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjRTUzOTM1IiBsZXR0ZXItc3BhY2luZz0iMSI+RE9OJ1Q8L3RleHQ+CiAgICA8dGV4dCB4PSI0OTkiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidBcmlhbCBCbGFjaycsIEltcGFjdCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iIzFhMGEyZSIgbGV0dGVyLXNwYWNpbmc9IjIiPkRJRSEg8J+SgDwvdGV4dD4KICAgIDxyZWN0IHg9IjExMCIgeT0iNDg4IiB3aWR0aD0iNDYwIiBoZWlnaHQ9Ijk2IiByeD0iMTQiIGZpbGw9IiMxYTBhMmUiIG9wYWNpdHk9IjAuOTMiLz4KICAgIDxyZWN0IHg9IjExMCIgeT0iNDg4IiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjYiIHJ4PSIwIiBmaWxsPSIjRkZENzAwIiBvcGFjaXR5PSIwLjciLz4KICAgIDxyZWN0IHg9IjExMCIgeT0iNTc4IiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjYiIHJ4PSIwIiBmaWxsPSIjRkZENzAwIiBvcGFjaXR5PSIwLjciLz4KICAgIDx0ZXh0IHg9IjM0MCIgeT0iNTMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ0FyaWFsIEJsYWNrJywgSW1wYWN0LCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjRkZENzAwIiBsZXR0ZXItc3BhY2luZz0iNCI+RkxPUFBZPC90ZXh0PgogICAgPHRleHQgeD0iMzQwIiB5PSI1NzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInQXJpYWwgQmxhY2snLCBJbXBhY3QsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzgiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNFNTM5MzUiIGxldHRlci1zcGFjaW5nPSI4Ij5DT0NLPC90ZXh0PgogIDwvZz4KCiAgPHJlY3QgeD0iOTAiIHk9IjkwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjUwMCIgcng9IjgwIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkQ3MDAiIHN0cm9rZS13aWR0aD0iNiIvPgogIDxyZWN0IHg9Ijk3IiB5PSI5NyIgd2lkdGg9IjQ4NiIgaGVpZ2h0PSI0ODYiIHJ4PSI3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZENzAwIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuMzUiLz4KPC9zdmc+Cg==">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAyNCIgaGVpZ2h0PSIxMDI0IiB2aWV3Qm94PSIwIDAgNjgwIDY4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0icm91bmRDbGlwNyI+CiAgICAgIDxyZWN0IHg9IjkwIiB5PSI5MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIHJ4PSI4MCIvPgogICAgPC9jbGlwUGF0aD4KICA8L2RlZnM+CgogIDxyZWN0IHg9IjkwIiB5PSI5MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSI1MDAiIHJ4PSI4MCIgZmlsbD0iIzVCQzhGNSIvPgoKICA8ZyBjbGlwLXBhdGg9InVybCgjcm91bmRDbGlwNykiPgogICAgPHJlY3QgeD0iOTAiIHk9IjkwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE4MCIgZmlsbD0iIzg3Q0VFQiIvPgogICAgPHJlY3QgeD0iOTAiIHk9IjI3MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiM2QkM0RTgiLz4KICAgIDxlbGxpcHNlIGN4PSIxNjAiIGN5PSIxNTUiIHJ4PSIzOCIgcnk9IjIyIiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC45Ii8+CiAgICA8ZWxsaXBzZSBjeD0iMTk1IiBjeT0iMTQ1IiByeD0iMzAiIHJ5PSIyMCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuOSIvPgogICAgPGVsbGlwc2UgY3g9IjEzMCIgY3k9IjE1OCIgcng9IjI1IiByeT0iMTgiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjkiLz4KICAgIDxlbGxpcHNlIGN4PSI0OTAiIGN5PSIxNzAiIHJ4PSI0MiIgcnk9IjI0IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC44NSIvPgogICAgPGVsbGlwc2UgY3g9IjUyOCIgY3k9IjE2MCIgcng9IjI4IiByeT0iMTgiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjg1Ii8+CiAgICA8ZWxsaXBzZSBjeD0iNDYwIiBjeT0iMTczIiByeD0iMjIiIHJ5PSIxNiIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuODUiLz4KICAgIDxlbGxpcHNlIGN4PSIzNDAiIGN5PSIxMzAiIHJ4PSIzMCIgcnk9IjE2IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC43Ii8+CiAgICA8ZWxsaXBzZSBjeD0iMzY4IiBjeT0iMTIyIiByeD0iMjIiIHJ5PSIxNCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuNyIvPgogICAgPHJlY3QgeD0iMTE4IiB5PSI5MCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjE1NSIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMTI0IiB5PSI5MCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE1NSIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iMTA4IiB5PSIyNDAiIHdpZHRoPSI4OCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiM0Q0FGNTAiLz4KICAgIDxyZWN0IHg9IjExNCIgeT0iMjQwIiB3aWR0aD0iMjIiIGhlaWdodD0iMzYiIHJ4PSIzIiBmaWxsPSIjN0JENjdCIi8+CiAgICA8cmVjdCB4PSIxMDgiIHk9IjM0MCIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iMTE0IiB5PSIzNDAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM3QkQ2N0IiLz4KICAgIDxyZWN0IHg9IjExOCIgeT0iMzc2IiB3aWR0aD0iNjgiIGhlaWdodD0iMTEwIiBmaWxsPSIjM0Q4QjNEIi8+CiAgICA8cmVjdCB4PSIxMjQiIHk9IjM3NiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjExMCIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iNDk0IiB5PSI5MCIgd2lkdGg9IjY4IiBoZWlnaHQ9IjE4NSIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNTAwIiB5PSI5MCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4NSIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iNDg0IiB5PSIyNzAiIHdpZHRoPSI4OCIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiM0Q0FGNTAiLz4KICAgIDxyZWN0IHg9IjQ5MCIgeT0iMjcwIiB3aWR0aD0iMjIiIGhlaWdodD0iMzYiIHJ4PSIzIiBmaWxsPSIjN0JENjdCIi8+CiAgICA8cmVjdCB4PSI0ODQiIHk9IjM2MCIgd2lkdGg9Ijg4IiBoZWlnaHQ9IjM2IiByeD0iNiIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iNDkwIiB5PSIzNjAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIzNiIgcng9IjMiIGZpbGw9IiM3QkQ2N0IiLz4KICAgIDxyZWN0IHg9IjQ5NCIgeT0iMzk2IiB3aWR0aD0iNjgiIGhlaWdodD0iOTAiIGZpbGw9IiMzRDhCM0QiLz4KICAgIDxyZWN0IHg9IjUwMCIgeT0iMzk2IiB3aWR0aD0iMTgiIGhlaWdodD0iOTAiIGZpbGw9IiM1REI4NUQiLz4KICAgIDxyZWN0IHg9IjkwIiB5PSI0NjIiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTI4IiBmaWxsPSIjNENBRjUwIi8+CiAgICA8cmVjdCB4PSI5MCIgeT0iNDYyIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjI0IiBmaWxsPSIjNURCODVEIi8+CiAgICA8cmVjdCB4PSI5MCIgeT0iNDg2IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjEwNCIgZmlsbD0iI0M4QTA1QSIvPgogICAgPHJlY3QgeD0iOTAiIHk9IjQ4NiIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOCIgZmlsbD0iI2EwNzg0MCIvPgogICAgPHJlY3QgeD0iMTEwIiB5PSI0NTUiIHdpZHRoPSI4IiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMTQwIiB5PSI0NTgiIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iMTcwIiB5PSI0NTMiIHdpZHRoPSI4IiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMjEwIiB5PSI0NTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjE4IiByeD0iMyIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iMjUwIiB5PSI0NTQiIHdpZHRoPSI4IiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iMzAwIiB5PSI0NTciIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iMzcwIiB5PSI0NTMiIHdpZHRoPSI4IiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNDEwIiB5PSI0NTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjE4IiByeD0iMyIgZmlsbD0iIzVEQjg1RCIvPgogICAgPHJlY3QgeD0iNDUwIiB5PSI0NTQiIHdpZHRoPSI4IiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNDkwIiB5PSI0NTciIHdpZHRoPSI2IiBoZWlnaHQ9IjE2IiByeD0iMyIgZmlsbD0iIzRDQUY1MCIvPgogICAgPHJlY3QgeD0iNTMwIiB5PSI0NTMiIHdpZHRoPSI4IiBoZWlnaHQ9IjIyIiByeD0iMyIgZmlsbD0iIzNEOEIzRCIvPgogICAgPHJlY3QgeD0iNTYwIiB5PSI0NTUiIHdpZHRoPSI2IiBoZWlnaHQ9IjE4IiByeD0iMyIgZmlsbD0iIzVEQjg1RCIvPgogICAgPGVsbGlwc2UgY3g9IjMzMCIgY3k9IjMyNSIgcng9Ijg4IiByeT0iNzUiIGZpbGw9IiNGNUE2MjMiLz4KICAgIDxlbGxpcHNlIGN4PSIzNDUiIGN5PSIzMzUiIHJ4PSI1NSIgcnk9IjQ4IiBmaWxsPSIjRjhDNTZEIi8+CiAgICA8ZWxsaXBzZSBjeD0iMjk1IiBjeT0iMzMwIiByeD0iNTgiIHJ5PSIzNCIgdHJhbnNmb3JtPSJyb3RhdGUoLTE1IDI5NSAzMzApIiBmaWxsPSIjRTg4NjBBIi8+CiAgICA8cGF0aCBkPSJNMjQ4IDMxMCBMMjA1IDI3MCBMMjE4IDMwNSBMMjAwIDMyNSBMMjI1IDMyMCBMMjEwIDM0NSBMMjQyIDMzMyIgZmlsbD0iI0Q0NzMwQSIvPgogICAgPGVsbGlwc2UgY3g9IjM2MiIgY3k9IjI2NyIgcng9IjMwIiByeT0iMzgiIGZpbGw9IiNGNUE2MjMiLz4KICAgIDxlbGxpcHNlIGN4PSIzNzUiIGN5PSIyMjgiIHJ4PSI0MiIgcnk9IjM4IiBmaWxsPSIjRjVBNjIzIi8+CiAgICA8ZWxsaXBzZSBjeD0iMzgyIiBjeT0iMjI1IiByeD0iMjgiIHJ5PSIyNCIgZmlsbD0iI0Y4QzU2RCIgb3BhY2l0eT0iMC41Ii8+CiAgICA8cGF0aCBkPSJNMzY1IDE5OCBDMzY5IDE3MiAzODMgMTY1IDM4NyAxODIgQzM5NSAxNjAgNDA3IDE2NSA0MDMgMTgyIEM0MTMgMTY1IDQyMSAxNzIgNDE1IDE4OCBDNDExIDE4MCAzOTcgMTg4IDM5MiAxOTUgTDM3NyAyMDAgWiIgZmlsbD0iI0U1MzkzNSIvPgogICAgPGVsbGlwc2UgY3g9IjM5NSIgY3k9IjI1MiIgcng9IjE0IiByeT0iMTgiIGZpbGw9IiNFNTM5MzUiLz4KICAgIDxwYXRoIGQ9Ik00MTEgMjIwIEw0NTAgMjI4IEw0MTEgMjM4IFoiIGZpbGw9IiNGRkMxMDciLz4KICAgIDxsaW5lIHgxPSI0MTEiIHkxPSIyMjkiIHgyPSI0NDYiIHkyPSIyMjkiIHN0cm9rZT0iI2U2YTgwMCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDxjaXJjbGUgY3g9IjM5NyIgY3k9IjIxNSIgcj0iMTUiIGZpbGw9IndoaXRlIi8+CiAgICA8Y2lyY2xlIGN4PSI0MDAiIGN5PSIyMTUiIHI9IjEwIiBmaWxsPSIjMWExYTJlIi8+CiAgICA8Y2lyY2xlIGN4PSI0MDQiIGN5PSIyMTAiIHI9IjQiIGZpbGw9IndoaXRlIi8+CiAgICA8Y2lyY2xlIGN4PSIzOTciIGN5PSIyMTUiIHI9IjE1IiBmaWxsPSJub25lIiBzdHJva2U9IiNjODg2MGEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cGF0aCBkPSJNMzg2IDIwMCBRMzk3IDE5NSA0MDggMjAwIiBzdHJva2U9IiNjODg2MGEiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8cmVjdCB4PSIzMTAiIHk9IjM5MyIgd2lkdGg9IjEyIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0ZGQzEwNyIvPgogICAgPHJlY3QgeD0iMzM4IiB5PSIzOTMiIHdpZHRoPSIxMiIgaGVpZ2h0PSI0MCIgcng9IjQiIGZpbGw9IiNGRkMxMDciLz4KICAgIDxwYXRoIGQ9Ik0zMTAgNDMzIEwyOTAgNDQ1IE0zMTAgNDMzIEwzMDUgNDUwIE0zMTAgNDMzIEwzMjIgNDQ3IiBzdHJva2U9IiNGRkMxMDciIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNMzUwIDQzMyBMMzMwIDQ0NSBNMzUwIDQzMyBMMzQ1IDQ1MCBNMzUwIDQzMyBMMzYyIDQ0NyIgc3Ryb2tlPSIjRkZDMTA3IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHJlY3QgeD0iNDI0IiB5PSIxMzMiIHdpZHRoPSIxNTgiIGhlaWdodD0iNzIiIHJ4PSIxOCIgZmlsbD0icmdiYSgwLDAsMCwwLjE1KSIvPgogICAgPHBhdGggZD0iTTQzOCAxMjggUTQyMCAxMjggNDIwIDE0NiBMNDIwIDE4MiBRNDIwIDIwMCA0MzggMjAwIEw0NTIgMjAwIEw0NDAgMjE4IEw0NjggMjAwIEw1NjAgMjAwIFE1NzggMjAwIDU3OCAxODIgTDU3OCAxNDYgUTU3OCAxMjggNTYwIDEyOCBaIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjMWEwYTJlIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDx0ZXh0IHg9IjQ5OSIgeT0iMTU4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ0FyaWFsIEJsYWNrJywgSW1wYWN0LCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjRTUzOTM1IiBsZXR0ZXItc3BhY2luZz0iMSI+RE9OJ1Q8L3RleHQ+CiAgICA8dGV4dCB4PSI0OTkiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IidBcmlhbCBCbGFjaycsIEltcGFjdCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZm9udC13ZWlnaHQ9IjkwMCIgZmlsbD0iIzFhMGEyZSIgbGV0dGVyLXNwYWNpbmc9IjIiPkRJRSEg8J+SgDwvdGV4dD4KICAgIDxyZWN0IHg9IjExMCIgeT0iNDg4IiB3aWR0aD0iNDYwIiBoZWlnaHQ9Ijk2IiByeD0iMTQiIGZpbGw9IiMxYTBhMmUiIG9wYWNpdHk9IjAuOTMiLz4KICAgIDxyZWN0IHg9IjExMCIgeT0iNDg4IiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjYiIHJ4PSIwIiBmaWxsPSIjRkZENzAwIiBvcGFjaXR5PSIwLjciLz4KICAgIDxyZWN0IHg9IjExMCIgeT0iNTc4IiB3aWR0aD0iNDYwIiBoZWlnaHQ9IjYiIHJ4PSIwIiBmaWxsPSIjRkZENzAwIiBvcGFjaXR5PSIwLjciLz4KICAgIDx0ZXh0IHg9IjM0MCIgeT0iNTMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iJ0FyaWFsIEJsYWNrJywgSW1wYWN0LCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iOTAwIiBmaWxsPSIjRkZENzAwIiBsZXR0ZXItc3BhY2luZz0iNCI+RkxPUFBZPC90ZXh0PgogICAgPHRleHQgeD0iMzQwIiB5PSI1NzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSInQXJpYWwgQmxhY2snLCBJbXBhY3QsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzgiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNFNTM5MzUiIGxldHRlci1zcGFjaW5nPSI4Ij5DT0NLPC90ZXh0PgogIDwvZz4KCiAgPHJlY3QgeD0iOTAiIHk9IjkwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjUwMCIgcng9IjgwIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkQ3MDAiIHN0cm9rZS13aWR0aD0iNiIvPgogIDxyZWN0IHg9Ijk3IiB5PSI5NyIgd2lkdGg9IjQ4NiIgaGVpZ2h0PSI0ODYiIHJ4PSI3NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZENzAwIiBzdHJva2Utd2lkdGg9IjIiIG9wYWNpdHk9IjAuMzUiLz4KPC9zdmc+Cg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Floppy Cock">
+<meta name="theme-color" content="#1a0a2e">
+<title>Floppy Cock 🐓</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;900&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #1a0a2e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Fredoka One', cursive;
+    overflow: hidden;
+    touch-action: none;
+  }
+
+  #phone-frame {
+    width: 390px;
+    height: 844px;
+    background: #111;
+    border-radius: 55px;
+    box-shadow: 0 0 0 12px #222, 0 0 0 14px #444, 0 30px 80px rgba(0,0,0,0.8);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Notch */
+  #phone-frame::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    transform: translateX(-50%);
+    width: 126px; height: 34px;
+    background: #111;
+    border-radius: 0 0 20px 20px;
+    z-index: 100;
+  }
+
+  #game-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  #ui-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  .tap-btn, .go-btn {
+    pointer-events: all;
+  }
+
+  #score-display {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 64px;
+    color: white;
+    text-shadow: 0 4px 0 rgba(0,0,0,0.3), 0 0 20px rgba(255,200,0,0.4);
+    letter-spacing: 2px;
+  }
+
+  #screen {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s;
+  }
+
+  #start-screen {
+    background: linear-gradient(180deg, #87CEEB 0%, #87CEEB 60%, #8B7355 60%, #8B7355 100%);
+  }
+
+  .game-title {
+    font-size: 52px;
+    color: #fff;
+    text-shadow: 3px 3px 0 #b8860b, 6px 6px 0 rgba(0,0,0,0.2);
+    margin-bottom: 8px;
+    text-align: center;
+    line-height: 1;
+  }
+
+  .game-subtitle {
+    font-size: 22px;
+    color: #fff7cc;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.3);
+    margin-bottom: 40px;
+  }
+
+  .big-cock {
+    font-size: 100px;
+    animation: bob 1s ease-in-out infinite;
+    margin-bottom: 30px;
+    filter: drop-shadow(4px 4px 8px rgba(0,0,0,0.3));
+  }
+
+  @keyframes bob {
+    0%, 100% { transform: translateY(0) rotate(-5deg); }
+    50% { transform: translateY(-15px) rotate(5deg); }
+  }
+
+  .tap-btn {
+    background: linear-gradient(180deg, #FFD700, #FFA500);
+    border: none;
+    border-radius: 30px;
+    padding: 16px 48px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 28px;
+    color: #7B3F00;
+    box-shadow: 0 6px 0 #c47a00, 0 8px 20px rgba(0,0,0,0.3);
+    cursor: pointer;
+    pointer-events: all;
+    transition: transform 0.1s, box-shadow 0.1s;
+    animation: pulse 1.5s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+
+  .tap-btn:active {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0 #c47a00;
+  }
+
+  #game-over-screen {
+    background: rgba(0,0,0,0.75);
+    backdrop-filter: blur(4px);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .go-panel {
+    background: linear-gradient(180deg, #f5e6c8, #e8d5a3);
+    border-radius: 24px;
+    padding: 32px 40px;
+    text-align: center;
+    box-shadow: 0 8px 0 #b8960a, 0 12px 40px rgba(0,0,0,0.5);
+    border: 4px solid #FFD700;
+    min-width: 280px;
+  }
+
+  .go-title {
+    font-size: 48px;
+    color: #c0392b;
+    text-shadow: 3px 3px 0 rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+  }
+
+  .score-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px 0;
+    font-size: 20px;
+    color: #5D4037;
+  }
+
+  .score-val {
+    font-size: 26px;
+    color: #1a237e;
+  }
+
+  .medal {
+    font-size: 60px;
+    margin: 16px 0;
+  }
+
+  .btn-row {
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .go-btn {
+    background: linear-gradient(180deg, #4CAF50, #388E3C);
+    border: none;
+    border-radius: 16px;
+    padding: 12px 28px;
+    font-family: 'Fredoka One', cursive;
+    font-size: 22px;
+    color: white;
+    box-shadow: 0 5px 0 #1B5E20;
+    cursor: pointer;
+    pointer-events: all;
+    transition: transform 0.1s;
+  }
+
+  .go-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #1B5E20; }
+
+  .go-btn.orange {
+    background: linear-gradient(180deg, #FF9800, #F57C00);
+    box-shadow: 0 5px 0 #E65100;
+  }
+  .go-btn.orange:active { box-shadow: 0 2px 0 #E65100; }
+
+  canvas { display: block; }
+
+  /* Achievement popup */
+  #achievement-popup {
+    position: absolute;
+    top: 100px; left: 50%; transform: translateX(-50%) translateY(-120px);
+    background: linear-gradient(135deg, #1a237e, #283593);
+    border: 3px solid #FFD700;
+    border-radius: 20px;
+    padding: 14px 24px;
+    text-align: center;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.5), 0 0 20px rgba(255,215,0,0.3);
+    z-index: 50;
+    pointer-events: none;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.4s;
+    opacity: 0;
+    min-width: 260px;
+  }
+  #achievement-popup.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+  .ach-label {
+    font-size: 12px;
+    color: #FFD700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .ach-icon { font-size: 36px; margin: 4px 0; }
+  .ach-title {
+    font-size: 20px;
+    color: white;
+    text-shadow: 1px 1px 0 rgba(0,0,0,0.3);
+  }
+  .ach-desc {
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    margin-top: 3px;
+    font-family: 'Nunito', sans-serif;
+  }
+
+
+  #username-screen {
+    position: absolute; top:0; left:0; right:0; bottom:0;
+    background: linear-gradient(180deg, #87CEEB 0%, #87CEEB 60%, #8B7355 60%);
+    display: none; flex-direction: column; align-items: center; justify-content: center;
+    pointer-events: all; z-index: 20;
+  }
+  .username-panel {
+    background: linear-gradient(180deg, #f5e6c8, #e8d5a3);
+    border-radius: 24px; padding: 32px 32px;
+    text-align: center;
+    box-shadow: 0 8px 0 #b8960a, 0 12px 40px rgba(0,0,0,0.4);
+    border: 4px solid #FFD700; width: 300px;
+  }
+  .username-title { font-size: 36px; color: #7B3F00; margin-bottom: 6px; }
+  .username-sub { font-size: 16px; color: #a07040; margin-bottom: 20px; }
+  #username-input {
+    width: 100%; padding: 12px 16px; border-radius: 14px;
+    border: 3px solid #FFD700; font-family: 'Fredoka One', cursive;
+    font-size: 22px; text-align: center; background: #fffbe6;
+    color: #5D4037; outline: none; margin-bottom: 20px;
+    box-sizing: border-box;
+  }
+  #username-input:focus { border-color: #FF9800; }
+
+  /* Leaderboard screen */
+  #leaderboard-screen {
+    position: absolute; top:0; left:0; right:0; bottom:0;
+    background: rgba(0,0,0,0.85); backdrop-filter: blur(6px);
+    display: none; flex-direction: column; align-items: center; justify-content: center;
+    pointer-events: all; z-index: 20;
+  }
+  .lb-panel {
+    background: linear-gradient(180deg, #1a237e, #283593);
+    border-radius: 24px; padding: 24px 28px;
+    border: 4px solid #FFD700;
+    box-shadow: 0 8px 0 #b8960a, 0 12px 40px rgba(0,0,0,0.6);
+    width: 320px; max-height: 600px; overflow-y: auto;
+  }
+  .lb-title { font-size: 36px; color: #FFD700; text-align: center; margin-bottom: 16px;
+    text-shadow: 2px 2px 0 rgba(0,0,0,0.3); }
+  .lb-row {
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(255,255,255,0.08); border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 8px;
+  }
+  .lb-row.me { background: rgba(255,215,0,0.2); border: 2px solid #FFD700; }
+  .lb-rank { font-size: 22px; color: #FFD700; width: 36px; }
+  .lb-name { font-size: 18px; color: white; flex: 1; padding: 0 8px;
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lb-score { font-size: 22px; color: #4FC3F7; }
+  .lb-empty { text-align: center; color: rgba(255,255,255,0.5); font-size: 18px; padding: 20px 0; }
+  .lb-tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+  .lb-tab {
+    flex: 1; padding: 8px; border-radius: 12px; border: 2px solid rgba(255,215,0,0.3);
+    background: rgba(255,255,255,0.05); color: rgba(255,255,255,0.5);
+    font-family: 'Fredoka One', cursive; font-size: 15px; cursor: pointer;
+    pointer-events: all; text-align: center; transition: all 0.2s;
+  }
+  .lb-tab.active {
+    background: rgba(255,215,0,0.2); border-color: #FFD700; color: #FFD700;
+  }
+  .lb-month-label {
+    text-align: center; font-size: 13px; color: rgba(255,255,255,0.4);
+    margin-bottom: 10px; font-family: 'Nunito', sans-serif;
+  }
+  .lb-hof-month {
+    font-size: 12px; color: #FFD700; opacity: 0.7;
+    font-family: 'Nunito', sans-serif;
+  }
+  .lb-close-btn {
+    margin-top: 16px; background: linear-gradient(180deg, #FF9800, #F57C00);
+    border: none; border-radius: 16px; padding: 12px 40px;
+    font-family: 'Fredoka One', cursive; font-size: 22px; color: white;
+    box-shadow: 0 5px 0 #E65100; cursor: pointer; pointer-events: all;
+  }
+</style>
+</head>
+<body>
+
+<div id="phone-frame">
+  <canvas id="game-canvas"></canvas>
+
+  <div id="ui-overlay">
+    <div id="score-display">0</div>
+
+    <!-- Achievement popup -->
+    <div id="achievement-popup">
+      <div class="ach-label">🏅 Achievement Unlocked!</div>
+      <div class="ach-icon" id="ach-icon">🐣</div>
+      <div class="ach-title" id="ach-title">First Steps</div>
+      <div class="ach-desc" id="ach-desc">You passed your first pipe!</div>
+    </div>
+
+    <div id="start-screen" class="screen" style="position:absolute;top:0;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:all;">
+      <div class="big-cock">🐓</div>
+      <div class="game-title">Floppy Cock</div>
+      <div class="game-subtitle">🥚 The Legend Returns 🥚</div>
+      <button class="tap-btn" id="start-btn" style="pointer-events:all;z-index:999;position:relative;">TAP TO PLAY</button>
+      <button class="go-btn" id="lb-btn" style="margin-top:16px;pointer-events:all;z-index:999;position:relative;font-size:18px;padding:10px 28px;">🏆 LEADERBOARD</button>
+    </div>
+
+    <div id="game-over-screen" class="screen" style="position:absolute;top:0;left:0;right:0;bottom:0;display:none;flex-direction:column;align-items:center;justify-content:center;pointer-events:all;">
+      <div class="go-panel">
+        <div class="go-title">GAME OVER</div>
+        <div class="medal" id="medal">🥉</div>
+        <div class="score-row"><span>SCORE</span><span class="score-val" id="final-score">0</span></div>
+        <div class="score-row"><span>BEST</span><span class="score-val" id="best-score">0</span></div>
+        <div class="btn-row">
+          <button class="go-btn" id="retry-btn">▶ RETRY</button>
+          <button class="go-btn orange" id="menu-btn">🏠 MENU</button>
+        </div>
+        <button class="go-btn" id="go-lb-btn" style="margin-top:12px;width:100%;font-size:18px;padding:10px;">🏆 LEADERBOARD</button>
+      </div>
+    </div>
+
+    <!-- Username entry screen -->
+    <div id="username-screen">
+      <div class="username-panel">
+        <div class="username-title">🐓 Welcome!</div>
+        <div class="username-sub">Enter your name to play</div>
+        <input type="text" id="username-input" placeholder="Your name..." maxlength="16" autocomplete="off" />
+        <button class="tap-btn" id="username-btn" style="font-size:22px;padding:12px 36px;animation:none;">LET'S GO! 🥚</button>
+      </div>
+    </div>
+
+    <!-- Leaderboard screen -->
+    <div id="leaderboard-screen">
+      <div class="lb-panel">
+        <div class="lb-title">🏆 TOP COCKS</div>
+        <div class="lb-tabs">
+          <button class="lb-tab active" id="tab-monthly" style="pointer-events:all;">📅 This Month</button>
+          <button class="lb-tab" id="tab-hof" style="pointer-events:all;">🏛️ Hall of Fame</button>
+        </div>
+        <div class="lb-month-label" id="lb-month-label"></div>
+        <div id="lb-list"><div class="lb-empty">Loading... 🐓</div></div>
+      </div>
+      <button class="lb-close-btn" id="lb-close-btn">✕ CLOSE</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const canvas = document.getElementById('game-canvas');
+const ctx = canvas.getContext('2d');
+const W = 390, H = 844;
+canvas.width = W; canvas.height = H;
+
+// ── Audio Engine ──────────────────────────────────────────────
+let audioCtx = null;
+let musicNodes = [];
+let musicPlaying = false;
+
+function getAudio() {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  return audioCtx;
+}
+
+function playTone(freq, type, start, duration, vol = 0.3, ac = null) {
+  const a = ac || getAudio();
+  const osc = a.createOscillator();
+  const gain = a.createGain();
+  osc.connect(gain); gain.connect(a.destination);
+  osc.type = type;
+  osc.frequency.setValueAtTime(freq, a.currentTime + start);
+  gain.gain.setValueAtTime(0, a.currentTime + start);
+  gain.gain.linearRampToValueAtTime(vol, a.currentTime + start + 0.01);
+  gain.gain.linearRampToValueAtTime(0, a.currentTime + start + duration);
+  osc.start(a.currentTime + start);
+  osc.stop(a.currentTime + start + duration + 0.05);
+  return { osc, gain };
+}
+
+// Cheery looping chiptune melody
+const MELODY = [
+  [523, 0.0], [659, 0.15], [784, 0.30], [1047,0.45],
+  [784, 0.60], [659, 0.75], [523, 0.90], [659, 1.05],
+  [784, 1.20], [523, 1.35], [659, 1.50], [784, 1.65],
+  [1047,1.80], [784, 1.95], [659, 2.10], [523, 2.25],
+];
+const BASS = [
+  [131, 0.0], [131, 0.45], [165, 0.90], [165, 1.35],
+  [175, 1.80], [175, 2.25],
+];
+const LOOP_DUR = 2.55;
+let musicLoopTimeout = null;
+
+function playMusicLoop() {
+  if (!musicPlaying) return;
+  const a = getAudio();
+  MELODY.forEach(([f, t]) => playTone(f, 'square', t, 0.13, 0.08, a));
+  BASS.forEach(([f, t]) => playTone(f, 'triangle', t, 0.42, 0.12, a));
+  // percussion kick
+  [0, 0.9, 1.8].forEach(t => {
+    const buf = a.createBuffer(1, a.sampleRate * 0.1, a.sampleRate);
+    const d = buf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random()*2-1) * Math.pow(1 - i/d.length, 4);
+    const src = a.createBufferSource();
+    const g = a.createGain(); g.gain.value = 0.18;
+    src.buffer = buf; src.connect(g); g.connect(a.destination);
+    src.start(a.currentTime + t);
+  });
+  musicLoopTimeout = setTimeout(playMusicLoop, LOOP_DUR * 1000);
+}
+
+function startMusic() {
+  if (musicPlaying) return;
+  musicPlaying = true;
+  getAudio().resume();
+  playMusicLoop();
+}
+
+function stopMusic() {
+  musicPlaying = false;
+  if (musicLoopTimeout) { clearTimeout(musicLoopTimeout); musicLoopTimeout = null; }
+}
+
+function playCrashSound() {
+  const a = getAudio();
+  // Descending crash tone
+  const osc = a.createOscillator();
+  const gain = a.createGain();
+  osc.connect(gain); gain.connect(a.destination);
+  osc.type = 'sawtooth';
+  osc.frequency.setValueAtTime(400, a.currentTime);
+  osc.frequency.exponentialRampToValueAtTime(60, a.currentTime + 0.4);
+  gain.gain.setValueAtTime(0.4, a.currentTime);
+  gain.gain.linearRampToValueAtTime(0, a.currentTime + 0.5);
+  osc.start(a.currentTime);
+  osc.stop(a.currentTime + 0.55);
+
+  // Noise burst
+  const buf = a.createBuffer(1, a.sampleRate * 0.35, a.sampleRate);
+  const d = buf.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = (Math.random()*2-1) * Math.pow(1 - i/d.length, 2);
+  const src = a.createBufferSource();
+  const g = a.createGain(); g.gain.value = 0.3;
+  src.buffer = buf; src.connect(g); g.connect(a.destination);
+  src.start(a.currentTime);
+
+  // Sad "bwah" trombone
+  playTone(220, 'sine', 0.1, 0.25, 0.25, a);
+  playTone(180, 'sine', 0.3, 0.3,  0.2,  a);
+  playTone(140, 'sine', 0.55, 0.35, 0.15, a);
+}
+
+function playJumpSound() {
+  const a = getAudio();
+  playTone(440, 'square', 0, 0.04, 0.06, a);
+  playTone(660, 'square', 0.04, 0.04, 0.05, a);
+}
+// ── End Audio ─────────────────────────────────────────────────
+
+// ── Achievements ──────────────────────────────────────────────
+const ACHIEVEMENTS = [
+  { score: 25,  icon: '🐣', title: 'Hatchling',      desc: '25 pipes — you\'re warming up!' },
+  { score: 50,  icon: '🐥', title: 'Baby Bird',       desc: '50 pipes — finding your wings!' },
+  { score: 75,  icon: '🐔', title: 'Cock Apprentice', desc: '75 pipes — not bad at all!' },
+  { score: 100, icon: '🦅', title: 'Sky Warrior',     desc: '100 pipes — you\'re a legend!' },
+  { score: 125, icon: '🔥', title: 'On Fire',         desc: '125 pipes — absolutely insane!' },
+  { score: 150, icon: '💀', title: 'Death Wish',      desc: '150 pipes — are you even human?!' },
+  { score: 175, icon: '👑', title: 'Cock King',       desc: '175 pipes — bow down!' },
+  { score: 200, icon: '🌌', title: 'Transcendent',    desc: '200 pipes — you\'ve ascended!' },
+];
+
+// Extra titles for every 25 past 200
+const EXTRA_ACHIEVEMENTS = [
+  { icon: '🤖', title: 'Are You A Bot?',     desc: 'pipes — this can\'t be real...' },
+  { icon: '🧠', title: 'Galaxy Brain',       desc: 'pipes — your brain is enormous!' },
+  { icon: '👽', title: 'Alien Reflexes',     desc: 'pipes — not of this world!' },
+  { icon: '🦾', title: 'Cyborg',             desc: 'pipes — half human, half machine!' },
+  { icon: '⚡', title: 'Lightning Fingers',  desc: 'pipes — impossibly fast!' },
+  { icon: '🌀', title: 'Time Bender',        desc: 'pipes — you\'re bending reality!' },
+  { icon: '🎮', title: 'God Mode',           desc: 'pipes — cheat codes activated!' },
+  { icon: '🚀', title: 'To The Moon',        desc: 'pipes — there\'s no stopping you!' },
+];
+
+let achPopupTimeout = null;
+
+function checkAchievement(score) {
+  // Check fixed achievements first
+  const fixed = ACHIEVEMENTS.find(a => a.score === score);
+  if (fixed) { showAchievement(fixed); return; }
+
+  // Past 200 — every 25 points keep unlocking
+  if (score > 200 && (score - 200) % 25 === 0) {
+    const idx = Math.floor((score - 225) / 25) % EXTRA_ACHIEVEMENTS.length;
+    const extra = EXTRA_ACHIEVEMENTS[idx];
+    showAchievement({
+      icon: extra.icon,
+      title: extra.title,
+      desc: `${score} ${extra.desc}`
+    });
+  }
+}
+
+function showAchievement(ach) {
+  const popup = document.getElementById('achievement-popup');
+  document.getElementById('ach-icon').textContent = ach.icon;
+  document.getElementById('ach-title').textContent = ach.title;
+  document.getElementById('ach-desc').textContent = ach.desc;
+
+  // Play a little fanfare
+  playAchievementSound();
+
+  // Animate in
+  popup.classList.add('show');
+
+  // Clear any existing timeout
+  if (achPopupTimeout) clearTimeout(achPopupTimeout);
+
+  // Slide out after 3 seconds
+  achPopupTimeout = setTimeout(() => {
+    popup.classList.remove('show');
+  }, 3000);
+}
+
+function playAchievementSound() {
+  const a = getAudio();
+  // Rising fanfare notes
+  [[523,0],[659,0.1],[784,0.2],[1047,0.3],[1319,0.4]].forEach(([f,t]) => {
+    playTone(f, 'square', t, 0.12, 0.1, a);
+  });
+}
+// ── End Achievements ──────────────────────────────────────────
+
+// ── Username & Global Leaderboard (Supabase) ─────────────────
+const SUPABASE_URL = 'https://eikjociwisevuxqplozy.supabase.co';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVpa2pvY2l3aXNldnV4cXBsb3p5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQzMjk3MTAsImV4cCI6MjA4OTkwNTcxMH0.F9N1arRgkTX_-lImQWYLNY2nltg4DrBS26iBx5gXo2I';
+
+let currentUser = localStorage.getItem('flappycock_username') || '';
+let currentTab = 'monthly';
+
+function getMonthKey() {
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}`;
+}
+
+function getMonthLabel() {
+  const now = new Date();
+  return now.toLocaleString('default', { month: 'long', year: 'numeric' });
+}
+
+const sbHeaders = {
+  'apikey': SUPABASE_KEY,
+  'Authorization': `Bearer ${SUPABASE_KEY}`,
+  'Content-Type': 'application/json'
+};
+
+async function saveScore(name, score) {
+  try {
+    const month = getMonthKey();
+
+    // ── Save to all-time leaderboard ──
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/leaderboard?name=eq.${encodeURIComponent(name)}&select=id,score`, { headers: sbHeaders });
+    const existing = await res.json();
+    if (existing.length > 0) {
+      if (score > existing[0].score) {
+        await fetch(`${SUPABASE_URL}/rest/v1/leaderboard?id=eq.${existing[0].id}`, {
+          method: 'PATCH', headers: sbHeaders, body: JSON.stringify({ score })
+        });
+      }
+    } else {
+      await fetch(`${SUPABASE_URL}/rest/v1/leaderboard`, {
+        method: 'POST', headers: { ...sbHeaders, 'Prefer': 'return=minimal' },
+        body: JSON.stringify({ name, score })
+      });
+    }
+
+    // ── Save to monthly leaderboard ──
+    const mRes = await fetch(`${SUPABASE_URL}/rest/v1/leaderboard_monthly?name=eq.${encodeURIComponent(name)}&month=eq.${month}&select=id,score`, { headers: sbHeaders });
+    const mExisting = await mRes.json();
+    if (mExisting.length > 0) {
+      if (score > mExisting[0].score) {
+        await fetch(`${SUPABASE_URL}/rest/v1/leaderboard_monthly?id=eq.${mExisting[0].id}`, {
+          method: 'PATCH', headers: sbHeaders, body: JSON.stringify({ score })
+        });
+      }
+    } else {
+      await fetch(`${SUPABASE_URL}/rest/v1/leaderboard_monthly`, {
+        method: 'POST', headers: { ...sbHeaders, 'Prefer': 'return=minimal' },
+        body: JSON.stringify({ name, score, month })
+      });
+    }
+  } catch(e) { console.log('Score save failed:', e); }
+}
+
+async function loadMonthlyBoard() {
+  const month = getMonthKey();
+  const list = document.getElementById('lb-list');
+  document.getElementById('lb-month-label').textContent = `📅 ${getMonthLabel()}`;
+  list.innerHTML = '<div class="lb-empty">Loading... 🐓</div>';
+  try {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/leaderboard_monthly?month=eq.${month}&select=name,score&order=score.desc&limit=20`, { headers: sbHeaders });
+    const board = await res.json();
+    if (!board.length) {
+      list.innerHTML = '<div class="lb-empty">No scores this month yet!<br>Be the first! 🐓</div>';
+    } else {
+      const medals = ['🥇','🥈','🥉'];
+      list.innerHTML = board.map((e, i) => `
+        <div class="lb-row ${e.name === currentUser ? 'me' : ''}">
+          <span class="lb-rank">${medals[i] || (i+1)}</span>
+          <span class="lb-name">${e.name}${e.name === currentUser ? ' 👈' : ''}</span>
+          <span class="lb-score">${e.score}</span>
+        </div>`).join('');
+    }
+  } catch(e) { list.innerHTML = '<div class="lb-empty">Could not load scores 😕</div>'; }
+}
+
+async function loadHallOfFame() {
+  const list = document.getElementById('lb-list');
+  document.getElementById('lb-month-label').textContent = '🏛️ Past Monthly Champions';
+  list.innerHTML = '<div class="lb-empty">Loading... 🐓</div>';
+  try {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/hall_of_fame?select=name,score,month&order=month.desc,score.desc&limit=50`, { headers: sbHeaders });
+    const board = await res.json();
+    if (!board.length) {
+      list.innerHTML = '<div class="lb-empty">No past champions yet!<br>Keep playing! 🐓</div>';
+    } else {
+      // Group by month
+      const grouped = {};
+      board.forEach(e => {
+        if (!grouped[e.month]) grouped[e.month] = [];
+        grouped[e.month].push(e);
+      });
+      const medals = ['🥇','🥈','🥉'];
+      list.innerHTML = Object.entries(grouped).map(([month, entries]) => {
+        const date = new Date(month + '-01');
+        const label = date.toLocaleString('default', { month: 'long', year: 'numeric' });
+        return `<div style="margin-bottom:14px;">
+          <div class="lb-hof-month">📅 ${label}</div>
+          ${entries.slice(0,3).map((e,i) => `
+            <div class="lb-row ${e.name === currentUser ? 'me' : ''}">
+              <span class="lb-rank">${medals[i] || (i+1)}</span>
+              <span class="lb-name">${e.name}${e.name === currentUser ? ' 👈' : ''}</span>
+              <span class="lb-score">${e.score}</span>
+            </div>`).join('')}
+        </div>`;
+      }).join('');
+    }
+  } catch(e) { list.innerHTML = '<div class="lb-empty">Could not load hall of fame 😕</div>'; }
+}
+
+async function showLeaderboard() {
+  document.getElementById('leaderboard-screen').style.display = 'flex';
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('game-over-screen').style.display = 'none';
+  currentTab = 'monthly';
+  document.getElementById('tab-monthly').classList.add('active');
+  document.getElementById('tab-hof').classList.remove('active');
+  await loadMonthlyBoard();
+}
+
+function hideLeaderboard() {
+  document.getElementById('leaderboard-screen').style.display = 'none';
+  if (state === 'start') document.getElementById('start-screen').style.display = 'flex';
+  if (state === 'dead') document.getElementById('game-over-screen').style.display = 'flex';
+}
+
+function showUsernameScreen() {
+  document.getElementById('username-screen').style.display = 'flex';
+  document.getElementById('start-screen').style.display = 'none';
+  setTimeout(() => document.getElementById('username-input').focus(), 300);
+}
+
+function submitUsername() {
+  const val = document.getElementById('username-input').value.trim();
+  if (!val) { document.getElementById('username-input').placeholder = 'Please enter a name!'; return; }
+  currentUser = val;
+  localStorage.setItem('flappycock_username', currentUser);
+  document.getElementById('username-screen').style.display = 'none';
+  document.getElementById('start-screen').style.display = 'flex';
+}
+// ── End Leaderboard ───────────────────────────────────────────
+
+// Game state
+let state = 'start'; // start, countdown, playing, dead
+let score = 0, bestScore = 0, frame = 0;
+let countdown = 10, countdownTimer = null;
+
+// Bird
+const BIRD = {
+  x: 100, y: H/2, vy: 0,
+  w: 46, h: 40,
+  gravity: 0.55,
+  jumpForce: -10,
+  rotation: 0,
+  reset() { this.y = H/2; this.vy = 0; this.rotation = 0; }
+};
+
+// Pipes
+const PIPE_W = 72;
+const BASE_SPEED = 4.3;
+const BASE_GAP = 240;
+const MIN_GAP = 150; // never smaller than this
+const MAX_SPEED = 7.5;
+
+// Dynamic difficulty based on score
+function currentSpeed() { return Math.min(BASE_SPEED + score * 0.08, MAX_SPEED); }
+function currentGap()   { return Math.max(BASE_GAP  - score * 3,   MIN_GAP);   }
+
+let pipes = [];
+
+// Clouds
+let clouds = [
+  {x:60, y:80, s:1}, {x:180,y:50,s:0.8}, {x:300,y:100,s:1.2},
+  {x:100,y:160,s:0.6}, {x:260,y:140,s:0.9}
+];
+
+// Ground
+const GROUND_H = 80;
+let groundX = 0;
+
+function spawnPipe() {
+  const gap = currentGap();
+  const minY = 120, maxY = H - GROUND_H - gap - 120;
+  const topH = Math.random() * (maxY - minY) + minY;
+  pipes.push({ x: W + 10, topH, gap, scored: false });
+}
+
+function jump() {
+  if (state === 'playing') {
+    BIRD.vy = BIRD.jumpForce;
+    playJumpSound();
+  }
+}
+
+function startCountdown() {
+  state = 'countdown';
+  countdown = 5;
+  score = 0;
+  frame = 0;
+  pipes = [];
+  BIRD.reset();
+  document.getElementById('achievement-popup').classList.remove('show');
+  if (achPopupTimeout) { clearTimeout(achPopupTimeout); achPopupTimeout = null; }
+  document.getElementById('start-screen').style.display = 'none';
+  document.getElementById('game-over-screen').style.display = 'none';
+  document.getElementById('score-display').style.display = 'none';
+  if (countdownTimer) clearInterval(countdownTimer);
+  countdownTimer = setInterval(() => {
+    countdown--;
+    if (countdown <= 0) {
+      clearInterval(countdownTimer);
+      countdownTimer = null;
+      startGame();
+    }
+  }, 1000);
+}
+
+function startGame() {
+  state = 'playing';
+  document.getElementById('score-display').style.display = 'block';
+  document.getElementById('score-display').textContent = '0';
+  startMusic();
+  spawnPipe();
+}
+
+function gameOver() {
+  state = 'dead';
+  stopMusic();
+  playCrashSound();
+  if (score > bestScore) bestScore = score;
+  if (currentUser) saveScore(currentUser, score);
+  document.getElementById('final-score').textContent = score;
+  document.getElementById('best-score').textContent = bestScore;
+  const medal = score >= 30 ? '🏆' : score >= 20 ? '🥇' : score >= 10 ? '🥈' : '🥉';
+  document.getElementById('medal').textContent = medal;
+  document.getElementById('game-over-screen').style.display = 'flex';
+  document.getElementById('score-display').style.display = 'none';
+}
+
+function showMenu() {
+  state = 'start';
+  stopMusic();
+  if (countdownTimer) { clearInterval(countdownTimer); countdownTimer = null; }
+  document.getElementById('start-screen').style.display = 'flex';
+  document.getElementById('game-over-screen').style.display = 'none';
+  document.getElementById('score-display').style.display = 'block';
+  document.getElementById('score-display').textContent = '0';
+  BIRD.reset();
+  pipes = [];
+}
+
+// Draw helpers
+function drawSky() {
+  const grad = ctx.createLinearGradient(0,0,0,H - GROUND_H);
+  grad.addColorStop(0, '#5BC8F5');
+  grad.addColorStop(1, '#B0E2FF');
+  ctx.fillStyle = grad;
+  ctx.fillRect(0, 0, W, H - GROUND_H);
+}
+
+function drawCloud(x, y, s) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(s, s);
+  ctx.fillStyle = 'rgba(255,255,255,0.85)';
+  ctx.beginPath();
+  ctx.arc(0, 0, 28, 0, Math.PI*2);
+  ctx.arc(30, -10, 36, 0, Math.PI*2);
+  ctx.arc(65, 0, 28, 0, Math.PI*2);
+  ctx.arc(30, 20, 24, 0, Math.PI*2);
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawGround() {
+  // dirt
+  ctx.fillStyle = '#C8A05A';
+  ctx.fillRect(0, H - GROUND_H, W, GROUND_H);
+  // grass strip
+  ctx.fillStyle = '#5DB85D';
+  ctx.fillRect(0, H - GROUND_H, W, 22);
+
+  // moving grass blades
+  ctx.fillStyle = '#3D8B3D';
+  for (let i = 0; i < 20; i++) {
+    const gx = ((i * 22 - groundX) % W + W) % W;
+    ctx.fillRect(gx, H - GROUND_H, 6, 22);
+  }
+}
+
+function drawPipe(pipe) {
+  const radius = 8;
+  // Colors
+  const pipeGrad = ctx.createLinearGradient(pipe.x, 0, pipe.x + PIPE_W, 0);
+  pipeGrad.addColorStop(0, '#5DB85D');
+  pipeGrad.addColorStop(0.4, '#7BD67B');
+  pipeGrad.addColorStop(1, '#3D8B3D');
+
+  // Top pipe body
+  ctx.fillStyle = pipeGrad;
+  ctx.fillRect(pipe.x, 0, PIPE_W, pipe.topH - 20);
+
+  // Top pipe cap
+  ctx.fillStyle = '#4CAF50';
+  roundRect(ctx, pipe.x - 6, pipe.topH - 34, PIPE_W + 12, 34, radius);
+  ctx.fill();
+
+  // Bottom pipe body
+  const botY = pipe.topH + pipe.gap;
+  ctx.fillStyle = pipeGrad;
+  ctx.fillRect(pipe.x, botY + 20, PIPE_W, H - botY - 20);
+
+  // Bottom pipe cap
+  ctx.fillStyle = '#4CAF50';
+  roundRect(ctx, pipe.x - 6, botY, PIPE_W + 12, 34, radius);
+  ctx.fill();
+
+  // Shine
+  ctx.fillStyle = 'rgba(255,255,255,0.15)';
+  ctx.fillRect(pipe.x + 6, 0, 12, pipe.topH - 20);
+  ctx.fillRect(pipe.x + 6, botY + 20, 12, H - botY - 20);
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+function drawBird() {
+  ctx.save();
+  ctx.translate(BIRD.x, BIRD.y);
+  // Rotation based on velocity
+  BIRD.rotation = Math.max(-25, Math.min(60, BIRD.vy * 4));
+  ctx.rotate(BIRD.rotation * Math.PI / 180);
+
+  // Wing flap animation
+  const flapAngle = state === 'playing' ? Math.sin(frame * 0.3) * 0.4 : 0;
+
+  // Body (egg shape)
+  ctx.fillStyle = '#F5A623';
+  ctx.beginPath();
+  ctx.ellipse(0, 0, 22, 18, 0, 0, Math.PI*2);
+  ctx.fill();
+
+  // Chest
+  ctx.fillStyle = '#F8C56D';
+  ctx.beginPath();
+  ctx.ellipse(4, 2, 14, 12, 0, 0, Math.PI*2);
+  ctx.fill();
+
+  // Wing
+  ctx.save();
+  ctx.rotate(flapAngle);
+  ctx.fillStyle = '#E8860A';
+  ctx.beginPath();
+  ctx.ellipse(-6, 2, 14, 8, -0.4, 0, Math.PI*2);
+  ctx.fill();
+  ctx.restore();
+
+  // Tail feathers
+  ctx.fillStyle = '#D4730A';
+  ctx.beginPath();
+  ctx.moveTo(-18, -4);
+  ctx.lineTo(-30, -12);
+  ctx.lineTo(-26, 0);
+  ctx.lineTo(-30, 8);
+  ctx.lineTo(-18, 6);
+  ctx.closePath();
+  ctx.fill();
+
+  // Comb (red)
+  ctx.fillStyle = '#E53935';
+  ctx.beginPath();
+  ctx.moveTo(8, -16);
+  ctx.bezierCurveTo(14, -26, 20, -22, 16, -14);
+  ctx.bezierCurveTo(22, -20, 26, -14, 20, -10);
+  ctx.bezierCurveTo(24, -14, 26, -8, 18, -6);
+  ctx.lineTo(12, -8);
+  ctx.closePath();
+  ctx.fill();
+
+  // Wattle
+  ctx.fillStyle = '#E53935';
+  ctx.beginPath();
+  ctx.ellipse(14, 8, 5, 7, 0.3, 0, Math.PI*2);
+  ctx.fill();
+
+  // Beak
+  ctx.fillStyle = '#FFC107';
+  ctx.beginPath();
+  ctx.moveTo(18, -2);
+  ctx.lineTo(30, 0);
+  ctx.lineTo(18, 6);
+  ctx.closePath();
+  ctx.fill();
+
+  // Eye
+  ctx.fillStyle = 'white';
+  ctx.beginPath();
+  ctx.arc(12, -4, 6, 0, Math.PI*2);
+  ctx.fill();
+  ctx.fillStyle = '#1a1a1a';
+  ctx.beginPath();
+  ctx.arc(14, -4, 3.5, 0, Math.PI*2);
+  ctx.fill();
+  ctx.fillStyle = 'white';
+  ctx.beginPath();
+  ctx.arc(15, -5.5, 1.2, 0, Math.PI*2);
+  ctx.fill();
+
+  ctx.restore();
+}
+
+function drawParticles() {
+  // Death feathers
+  if (state === 'dead') {
+    for (let i = 0; i < 8; i++) {
+      const angle = (i / 8) * Math.PI * 2 + frame * 0.05;
+      const dist = Math.min((frame - deathFrame) * 3, 60);
+      const fx = BIRD.x + Math.cos(angle) * dist;
+      const fy = BIRD.y + Math.sin(angle) * dist;
+      ctx.save();
+      ctx.translate(fx, fy);
+      ctx.rotate(angle + frame * 0.1);
+      ctx.fillStyle = i % 2 === 0 ? '#F5A623' : '#E8860A';
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 8, 3, 0, 0, Math.PI*2);
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+}
+
+let deathFrame = 0;
+
+function update() {
+  frame++;
+  if (state === 'countdown') {
+    clouds.forEach(c => { c.x -= 0.4; if (c.x < -100) c.x = W + 80; });
+    BIRD.vy += BIRD.gravity * 0; // freeze bird during countdown
+    return;
+  }
+  if (state !== 'playing') return;
+
+  // Bird physics
+  BIRD.vy += BIRD.gravity;
+  BIRD.y += BIRD.vy;
+
+  // Move clouds slowly
+  clouds.forEach(c => { c.x -= 0.4; if (c.x < -100) c.x = W + 80; });
+
+  // Ground scroll
+  groundX = (groundX + currentSpeed()) % W;
+
+  // Pipes — first pipe spawns after 280 frames (~4.5s), then every 110 frames (~1.8s gap)
+  if (frame === 280 || (frame > 280 && (frame - 280) % 110 === 0)) spawnPipe();
+
+  pipes.forEach(p => {
+    p.x -= currentSpeed();
+
+    // Score
+    if (!p.scored && p.x + PIPE_W < BIRD.x) {
+      p.scored = true;
+      score++;
+      const lvl = score < 10 ? '' : score < 20 ? ' 🔥' : score < 30 ? ' 💀' : ' ☠️';
+      document.getElementById('score-display').textContent = score + lvl;
+      checkAchievement(score);
+    }
+
+    // Collision — use per-pipe gap
+    const bx = BIRD.x - 18, by = BIRD.y - 16, bw = 36, bh = 32;
+    if (bx + bw > p.x + 4 && bx < p.x + PIPE_W - 4) {
+      if (by < p.topH - 8 || by + bh > p.topH + p.gap + 8) {
+        deathFrame = frame;
+        gameOver();
+      }
+    }
+  });
+
+  // Remove off-screen pipes
+  pipes = pipes.filter(p => p.x > -PIPE_W - 20);
+
+  // Ceiling / floor
+  if (BIRD.y < 0 || BIRD.y > H - GROUND_H - 20) {
+    deathFrame = frame;
+    gameOver();
+  }
+}
+
+function drawCountdown() {
+  // Semi-transparent overlay
+  ctx.fillStyle = 'rgba(0,0,0,0.35)';
+  ctx.fillRect(0, 0, W, H);
+
+  const pulse = 1 + Math.sin(frame * 0.18) * 0.06;
+  ctx.save();
+  ctx.translate(W / 2, H / 2 - 40);
+  ctx.scale(pulse, pulse);
+
+  // Big circle bg
+  const color = countdown <= 3 ? '#E53935' : countdown <= 6 ? '#FF9800' : '#4CAF50';
+  ctx.beginPath();
+  ctx.arc(0, 0, 80, 0, Math.PI * 2);
+  ctx.fillStyle = color;
+  ctx.globalAlpha = 0.9;
+  ctx.fill();
+  ctx.globalAlpha = 1;
+
+  // Ring
+  ctx.beginPath();
+  ctx.arc(0, 0, 80, 0, Math.PI * 2);
+  ctx.strokeStyle = 'white';
+  ctx.lineWidth = 5;
+  ctx.stroke();
+
+  // Number
+  ctx.fillStyle = 'white';
+  ctx.font = 'bold 90px Fredoka One, cursive';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.shadowColor = 'rgba(0,0,0,0.3)';
+  ctx.shadowBlur = 10;
+  ctx.fillText(countdown, 0, 4);
+  ctx.shadowBlur = 0;
+
+  ctx.restore();
+
+  // "GET READY!" label
+  ctx.fillStyle = 'white';
+  ctx.font = 'bold 32px Fredoka One, cursive';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)';
+  ctx.shadowBlur = 8;
+  ctx.fillText('GET READY! 🐓', W / 2, H / 2 + 70);
+  ctx.shadowBlur = 0;
+}
+
+function render() {
+  ctx.clearRect(0, 0, W, H);
+  drawSky();
+  clouds.forEach(c => drawCloud(c.x, c.y, c.s));
+  pipes.forEach(drawPipe);
+  drawGround();
+
+  if (state !== 'start') {
+    drawBird();
+  }
+
+  if (state === 'countdown') drawCountdown();
+  if (state === 'dead') drawParticles();
+}
+
+function loop() {
+  update();
+  render();
+  requestAnimationFrame(loop);
+}
+
+// Controls — bulletproof mobile + desktop input
+const IGNORE_IDS = ['start-btn','retry-btn','menu-btn','lb-btn','go-lb-btn','lb-close-btn','username-btn','username-input','tab-monthly','tab-hof'];
+
+function handleInput(e) {
+  if (IGNORE_IDS.includes(e.target.id)) return;
+  if (state === 'playing') jump();
+}
+
+// Button handlers — both click and touchstart for max compatibility
+['click','touchstart'].forEach(evt => {
+  document.getElementById('start-btn').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation();
+    if (!currentUser) { showUsernameScreen(); } else { startCountdown(); }
+  });
+  document.getElementById('retry-btn').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation(); startCountdown();
+  });
+  document.getElementById('menu-btn').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation(); showMenu();
+  });
+  document.getElementById('lb-btn').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation(); showLeaderboard();
+  });
+  document.getElementById('go-lb-btn').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation(); showLeaderboard();
+  });
+  document.getElementById('lb-close-btn').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation(); hideLeaderboard();
+  });
+  document.getElementById('tab-monthly').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation();
+    currentTab = 'monthly';
+    document.getElementById('tab-monthly').classList.add('active');
+    document.getElementById('tab-hof').classList.remove('active');
+    loadMonthlyBoard();
+  });
+  document.getElementById('tab-hof').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation();
+    currentTab = 'hof';
+    document.getElementById('tab-hof').classList.add('active');
+    document.getElementById('tab-monthly').classList.remove('active');
+    loadHallOfFame();
+  });
+  document.getElementById('username-btn').addEventListener(evt, e => {
+    e.preventDefault(); e.stopPropagation(); submitUsername();
+  });
+});
+
+// Allow pressing Enter on username input
+document.getElementById('username-input').addEventListener('keydown', e => {
+  if (e.key === 'Enter') { e.preventDefault(); submitUsername(); }
+});
+
+// Tap anywhere to flap during gameplay
+document.addEventListener('touchstart', e => {
+  if (IGNORE_IDS.includes(e.target.id)) return;
+  e.preventDefault();
+  if (state === 'playing') jump();
+}, { passive: false });
+
+document.addEventListener('click', handleInput);
+
+document.addEventListener('keydown', e => {
+  if (e.code === 'Space' || e.code === 'ArrowUp') {
+    if (state === 'playing') jump();
+    e.preventDefault();
+  }
+});
+
+// Score display visibility
+const scoreEl = document.getElementById('score-display');
+scoreEl.style.display = 'block';
+
+// Show username screen on first visit
+if (!currentUser) {
+  document.getElementById('start-screen').style.display = 'none';
+  showUsernameScreen();
+}
+
+loop();
+</script>
+</body>
+</html>
